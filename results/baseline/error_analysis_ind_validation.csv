@@ -1,0 +1,22 @@
+id,text,label,predicted_label,correct,confidence
+474,"Dulu restoran ini merupakan favorit saya karena harganya yang relatif dijangkau dan rasanya yang lumayan. Namun sekarang, sepertinya ada penurunan rasa dari makanannya sehingga tidak spesial lagi. Kadang-kadang kalau sedang penuh, kita harus reserved tempat dan juga yang agak mengganggu adalah pelayanannya akan menjadi lebih lambat.",negative,positive,False,0.5973561977682021
+50,"Kami datang ke 18th restoran ini untuk merayakan wedding anniversary yang pertama. Kami memesan appetizer, course dan minum. Saat makanan datang, platinanya berkelas dan tidak asal-asalan, porsi yang semula kami rasa kurang banyak, pada akhirnya tidak bisa kami habiskan karena kekenyangan. Pelayanannya sempurna, kami bertemu dengan mbak isna, mulai dari awal kami masuk ke resto ini, kami langsung diberi meja.",positive,negative,False,0.45103559792108316
+716,Akhirnya saya menemukan cara yang tepat untuk aktivasi paket roaming telkomsel,neutral,negative,False,0.4820239828258635
+495,Semoga bisa mendapatkan redmi 5a buat anak ku karena dia maunya redmi 5a kebetulan kemarin waktu ada flash sale redmi 5a sudah masuk ke keranjang belanjaan tapi saat proses pembayarannya gagal dan akhirnya tidak kebagian,neutral,negative,False,0.5108201510784774
+68,Sobat 7 masih ada kesempatan untuk menonton cuplikan pada pukul 19.25 wib,neutral,negative,False,0.39190767308148017
+536,Kali ini cukup belanja rp. 60 ribu di homecare alfamart bisa tebus minyak goreng cuma gopek,positive,negative,False,0.39760530179315084
+720,Tempat ini menyediakan meja kursi di dalam dan luar ruangan. Karena kita bawa keluarga kita pilih di luar ruangan. Yang kita pesan hanya sate kambing dan gule saja.,neutral,positive,False,0.6749535591405655
+97,"Cuma hitung jumlah tulisan v9 di gambar ini, kamu bisa dapat kejutan dari bhinneka!",neutral,negative,False,0.4390045582516233
+215,Traveloka dulu liburan kemudian wkwkwkwk dah seperti bintang iklan banget enggak seh kita:,neutral,negative,False,0.4084225576008248
+533,Pssi punya rencana cadangan saat tunggu luis milla,neutral,negative,False,0.39651301044277654
+694,Pernah dapat kerjaan desain di toko roti mulai jam 8 pagi mengerjakan sampai jam 6 besok paginya baru pulang dari toko roti itu.,negative,neutral,False,0.43026600450998004
+730,"Eiger, itu barangnya bagus-bagus serius dah.",positive,negative,False,0.37542332236476667
+555,"Memasuki resto sagoo kita disuguhi interior antik, pernak pernik jadul mengingatkan kita akan barang barang lama di dapur zaman dulu. Makanan yang ditawarkan juga khas peranakan zaman dulu, harga, dan rasa sebanding biasa-biasa saja alias standar tidak ada yang istimewa, penampilan ruang dan penyajian juga sangat biasa.",negative,positive,False,0.5731652766909243
+960,Buah mangga yang kemarin gue lihat di pohon kayaknya sudah dimakan sama kelelawar.,neutral,negative,False,0.5070167018906396
+384,"Tidak ada duanya deh, semoga awet devicenya.",positive,negative,False,0.6367297961456967
+924,Mi nya mirip banget dengan mi nursijan yang asli yang sekarang sudah tidak ada lagi karena kokinya sudah almarhum. Nasi gorengnya juga rekomendasi,positive,negative,False,0.5902853222883262
+293,Maaf saya semalam dapat order dari regensi ke rs multazam pembayaran pakai gopay tapi tidak masuk ke deposit tolong dibantu,neutral,negative,False,0.4341482042478764
+192,Memang harga tidak membohongi. Harga makanan dan minuman di sini memang mahal. Tetapi sesuai dengan rasa dan tempat yang diberikan.,neutral,positive,False,0.63631031176474
+308,"Pertama kali saya makan di resto ini, begitu masuk ke resto, hanya ada sepasang suami - istri sedang menikmati makan malam. Tempatnya begitu luas namun kosong pada hari minggu pada jam makan malam. Ini bukan pertanda baik bagi sebuah resto. Makanannya juga kurang enak, ikannya tidak segar karena sudah hambar. Sangat tidak terkesan dan tidak akan menyarankan resto ini kepada siapapun.",negative,positive,False,0.6360319320473667
+322,"Rasanya kurang enak. Untuk resto korea, rasanya tidak authentic. Tempatnya bagus, dekornya comfortable.",negative,positive,False,0.5591526262875716
+873,Belakangan ini sudah terjadi dua kali gempa di lombok.,neutral,negative,False,0.5233956105740407

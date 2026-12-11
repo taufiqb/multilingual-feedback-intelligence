@@ -1,0 +1,87 @@
+{
+    "overall": {
+        "accuracy": 0.7533333333333333,
+        "macro_f1": 0.7119455999590523,
+        "model": "combined_tfidf",
+        "split": "test",
+        "languages": [
+            "ind",
+            "eng",
+            "jav"
+        ]
+    },
+    "per_language": {
+        "ind": {
+            "accuracy": 0.7625,
+            "macro_precision": 0.7955084597941742,
+            "macro_recall": 0.7238341160599634,
+            "macro_f1": 0.7326207146155478,
+            "support": 400,
+            "confusion_matrix": [
+                [
+                    133,
+                    5,
+                    15
+                ],
+                [
+                    41,
+                    43,
+                    12
+                ],
+                [
+                    21,
+                    1,
+                    129
+                ]
+            ]
+        },
+        "eng": {
+            "accuracy": 0.76,
+            "macro_precision": 0.8023702676097292,
+            "macro_recall": 0.7153318833051984,
+            "macro_f1": 0.7213282369804109,
+            "support": 400,
+            "confusion_matrix": [
+                [
+                    132,
+                    4,
+                    17
+                ],
+                [
+                    48,
+                    38,
+                    10
+                ],
+                [
+                    17,
+                    0,
+                    134
+                ]
+            ]
+        },
+        "jav": {
+            "accuracy": 0.7375,
+            "macro_precision": 0.7561794811594438,
+            "macro_recall": 0.68543316885253,
+            "macro_f1": 0.681887848281198,
+            "support": 400,
+            "confusion_matrix": [
+                [
+                    129,
+                    7,
+                    17
+                ],
+                [
+                    54,
+                    30,
+                    12
+                ],
+                [
+                    14,
+                    1,
+                    136
+                ]
+            ]
+        }
+    }
+}

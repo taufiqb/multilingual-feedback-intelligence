@@ -1,0 +1,27 @@
+id,text,label,predicted_label,correct,confidence
+556,"Minimal cek pesenku, ana masalah sing ruwet, nggenahe ana ning DM",neutral,negative,False,0.39034950718108263
+474,"Mbien restoran iki yaiku favoritku amarga regane sing relatif kajangkau lan rasane sing lumayan. Nanging saiki, kayane ana pamedunan rasa saka panganane dadi ora spesial maneh. Kala-kala yen lagi kebak, dhewe kudu mesen panggonan lan uga sing agak nganggu yaiku pelayanane bakal dadi luwih alon.",negative,positive,False,0.5713507046860377
+342,Dhewe nyaranake kanggo nggunakake perangkat liya dhisik kaya browser dekstop utawa laptop sing nindakake transaksi ing tokopedia.,neutral,negative,False,0.34813986712989947
+716,Akhire aku nemukake cara sing pas dinggo paket roaming telkomsel,neutral,negative,False,0.5052991914198534
+495,Muga isa ngentukake redmi 5a kanggo anak ku amarga deknen pengene redmi 5a kaya kedadeyane wingi wektu ana flash sale redmi 5a uwis mlebu marang kranjang belanja nanging wektu proses mbayare gagal lan akhire ora kabagian,neutral,negative,False,0.5729891183788512
+68,Sobat 7 egek ana kesempatan kanggo nonton cuplikan nang jam 19.25 wib,neutral,negative,False,0.43065328576964124
+814,"Bar saka tebing keraton, aku lan bareng peserta trip mutusne dinggo mangan awan ning boemi joglo. Awakdewe pesen sega liwet karo porsi dingge 8 uwong, sega liwet lagek dihidangne bar ngenteni 1 jam luwih. Iku uga awakdewe kudu ngenteni meneh sendok, garpu lan piring. Ketok banget, tim restoran kedandapan pas pengunjung rame.",negative,positive,False,0.49173712665993785
+536,Kali iki cukup belonjo rp. 60 ewu ning homecare alfamart isa tebus lenga klentik mung limang atus,positive,negative,False,0.3991755914899776
+720,Panggonan iki nyediakake meja kursi ing njero lan njaba ruangan. Amarga dhewe nggawa kaluwarga dhewe milih njaba ruangan. Sing dhewe pesen mung sate wedus lan gule tok.,neutral,positive,False,0.5361953032366007
+97,"Mung nyacah jumlah tulisan v9 ing gambar iki, kowe isa entuk kejutan saka bhinneka!",neutral,negative,False,0.43999602795068476
+215,"Traveloka disik, terus dolan wkwkwkwk wis kaya bintang iklan banget nggak seh adewe",neutral,negative,False,0.5643872406547593
+120,"Positif: Rega murah, rasa lumayan, lak nglayani grapyak, mine apik teksture.",positive,negative,False,0.4312241909194526
+608,Bener ora angka siji dianggep dadi panggawa hoki ing pilkada jawa?,neutral,negative,False,0.5825093659872507
+188,Sak ngertiku jam resto bri awite jam siji awan sampek jam 2 awan wib. Nanging pancet bukak trx lak teller lan cor-e paling sitik loro.,neutral,negative,False,0.38898514751283625
+533,Pssi nduwe rencana cadangan pas nunggu luis milla,neutral,negative,False,0.4068862262740992
+555,"Mlebu resto sagoo awakdewe disuguhi interior antik, pernak pernik jadul ngelengne awakdewe karo barang barang lawas ning pawon jaman biyen. Panganan sing ditawakne uga khas peranakan jaman biyen, rega, lan rasane sebanding biasa-biasa ae alias standar ora anak sing istimewa, tampilane ruang lan penyajiane uga biasa banget.",negative,positive,False,0.539784926700109
+233,Revisi uu ormas bakale dilebokne dadi prolegnas pas sasi sidang januari iki. Kesepakatane ngono karo baleg,neutral,negative,False,0.39004013770225343
+960,Buwah pelem sing dekwingi aku delok ning wit ketoke uwis dipangan karo lawa.,neutral,negative,False,0.4119606653623317
+384,"Ora ana tandingane tenan, mugo awet pirantie.",positive,negative,False,0.7310168712134638
+924,Mi ne mirip banget karo mi nursijan sing asli sing saiki uwis ora ana meneh amarga kokine uwes almarhum. Sego gorenge uga dianjurake,positive,negative,False,0.5075143218346082
+293,Sepurane aku mambengi oleh pesenan saka regensi nyang rs multazam mbayare nganggo gopay nanging ora mlebu nyang deposit tulung diewangi,neutral,negative,False,0.5201394442615604
+192,Pancene rega ora isa ngapusi. Rega panganan lan ombenan ning kene pancene larang. Nanging sumbut karo rasa lan panggon sing diwenehne.,neutral,positive,False,0.48451938545349027
+308,"Kapisan aku mangan ing resto iki, pas mlebu marang resto, mung ana sapasang garwa sing lagi ngrasa mangan mbengi. Panggonane amba tenan nanging kosong pas dina minggu pas jam mangan mbengi. Iki udu pertanda apik kanggo resto. Panganane uga kurang enak, iwake ora seger amarga wis cemplang. Tenan ora kesengsem lan ora nyaranake resto iki kanggo sapa bae.",negative,positive,False,0.6216771071845019
+322,"Rasane kurang enak. Kanggo resto korea, rasane ora asli. Panggonane apik, dekore nyaman.",negative,positive,False,0.7407978430669188
+335,"Tolong infoake atm nang ndi wae ing semarang sing isa kanggo tarik tunai liwat bca mobile, matur suwun",neutral,negative,False,0.39956126229494954
+873,Siktas-siktas iki wis kedaden pindo gempa ning lombok.,neutral,negative,False,0.5135149966939206

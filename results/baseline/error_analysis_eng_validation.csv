@@ -1,0 +1,23 @@
+id,text,label,predicted_label,correct,confidence
+474,"This restaurant used to be my favorite because the price was relatively low and the taste was pretty good. But now there seems to be a decline in their food quality and it's no longer special. Sometimes when it's fully booked, we have to reserve a place and the other annoying part is that the service will become slower",negative,positive,False,0.5205146485284741
+50,"We came to this 18th resto to celebrate our first wedding anniversary. We ordered appetizers, courses, and drinks. When our food came, the plating was absolutely classy, they didn't mess up anything. The food portion we thought to be small turned out to be so huge that we couldn't finish them all. The service was perfect, we met with Ms. Isna, and as soon as we arrived in this resto, we got ourselves a table. ",positive,negative,False,0.5055121797656187
+716,I finally found the correct way to activate Talkomsel's roaming package,neutral,negative,False,0.4344910265855889
+129,How could you almost crash in such a traffic jam?,negative,neutral,False,0.4400153384754971
+495,I wish I could get my kid a Redmi 5a because he/she really wants it. I just happened to see a Redmi 5a on a previous flash sale. I've added it to my cart but the payment process failed so I didn't get it.,neutral,negative,False,0.5872230165064333
+68,Sobat 7 still have a chance to check out the snippets at 19.25 WIB,neutral,negative,False,0.3957066523714815
+536,"This time, just by spending Rp 60 thousand in Alfamart Homecare, you can get cooking oil for only 5 hundred",positive,neutral,False,0.5461489411662022
+720,"This place offered indoor and outdoor seats. Because we brought the whole family, we chose the outdoor spot. We only ordered the goat satay and curry.",neutral,positive,False,0.44515691428734266
+794,"The only thing interesting about this cafe is the eating-in-the-dark concept. If you get past that, there's really not much else. The food is okay enough. Nothing really special here",negative,positive,False,0.4599943398335786
+215,"Traveloka first, vacation later hahahaha, we sure sound just like the commercials huh?",neutral,negative,False,0.46652489352164656
+608,Is it true that the number one is considered a lucky charm in Javanese regional head election?,neutral,negative,False,0.3965720379690692
+188,"As far as I know, BRI resto is open from 13:00 until 14:00 WIB. But you can still have transactions when there are at least 2 tellers and 2 CS-es.",neutral,negative,False,0.41923045339877535
+533,PSSI has a backup plan while waiting for Luis Milla,neutral,negative,False,0.4088181055792211
+730,"Seriously, Eiger's stuff are top notch",positive,negative,False,0.3932793147732026
+555,"Getting inside Resto Sagoo, we were greeted by antique interior, the old school decors reminded us of old stuff in our old kitchen. The food offered was also distinctly ancient, the price and flavor matched each other, in that they were mediocre and nothing special. The dining room and food presentation were also quite plain.",negative,positive,False,0.6075923535699154
+960,I think the mango I saw on that tree yesterday has been eaten by a bat.,neutral,negative,False,0.4836926160509256
+384,"No contest, yo, hope the device is long-lastin'.",positive,negative,False,0.4127537187258991
+293,"Excuse me, I had an order from Regensi to Multazam hospital paid with GoPay but the money wouldn't get into my deposit. Please help.",neutral,negative,False,0.562357821486595
+192,Indeed the price does not lie. The price of the food and beverages here may be expensive. But it is appropriate with the taste and place provided.,neutral,positive,False,0.6814952926865195
+322,"The taste lacks deliciousness. For a Korean resto, the flavour is not authentic. The place is good, the decor is comfortable.",negative,positive,False,0.8311291666520205
+266,The incumbent pair of Pilkada Garut is still in the lead for now,neutral,negative,False,0.42655202694958994
+873,There have been two earthquakes in Lombok recently,neutral,negative,False,0.4807324942584778

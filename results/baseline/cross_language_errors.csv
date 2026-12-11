@@ -1,0 +1,16 @@
+id,actual_ind,predicted_ind,confidence_ind,actual_eng,predicted_eng,confidence_eng,actual_jav,predicted_jav,confidence_jav
+68,neutral,negative,0.39190767308148017,neutral,negative,0.3957066523714815,neutral,negative,0.43065328576964124
+192,neutral,positive,0.63631031176474,neutral,positive,0.6814952926865195,neutral,positive,0.48451938545349027
+215,neutral,negative,0.4084225576008248,neutral,negative,0.46652489352164656,neutral,negative,0.5643872406547593
+293,neutral,negative,0.4341482042478764,neutral,negative,0.562357821486595,neutral,negative,0.5201394442615604
+322,negative,positive,0.5591526262875716,negative,positive,0.8311291666520205,negative,positive,0.7407978430669188
+384,positive,negative,0.6367297961456967,positive,negative,0.4127537187258991,positive,negative,0.7310168712134638
+474,negative,positive,0.5973561977682021,negative,positive,0.5205146485284741,negative,positive,0.5713507046860377
+495,neutral,negative,0.5108201510784774,neutral,negative,0.5872230165064333,neutral,negative,0.5729891183788512
+533,neutral,negative,0.39651301044277654,neutral,negative,0.4088181055792211,neutral,negative,0.4068862262740992
+536,positive,negative,0.39760530179315084,positive,neutral,0.5461489411662022,positive,negative,0.3991755914899776
+555,negative,positive,0.5731652766909243,negative,positive,0.6075923535699154,negative,positive,0.539784926700109
+716,neutral,negative,0.4820239828258635,neutral,negative,0.4344910265855889,neutral,negative,0.5052991914198534
+720,neutral,positive,0.6749535591405655,neutral,positive,0.44515691428734266,neutral,positive,0.5361953032366007
+873,neutral,negative,0.5233956105740407,neutral,negative,0.4807324942584778,neutral,negative,0.5135149966939206
+960,neutral,negative,0.5070167018906396,neutral,negative,0.4836926160509256,neutral,negative,0.4119606653623317
