@@ -10,3 +10,10 @@ plotly>=5.18,<7
 requests>=2.31,<3
 pytest>=7,<10
 httpx>=0.26,<1
+
+# Dashboard visualization
+altair>=5,<7
+
+# Track B: fine-tuned XLM-RoBERTa
+torch>=2.0,<3
+transformers>=4.40,<6
